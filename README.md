@@ -2,6 +2,11 @@
 
 An MCP server that captures, catalogs, and retrieves premium UI animations from live websites using Playwright. Build a personal library of scroll-triggered animations, transitions, and interactive components that AI agents can reference when building interfaces.
 
+## Prerequisites
+
+- **Node.js 22.5+** — required for the built-in `node:sqlite` module (`node --version` to check)
+- npm 10+
+
 ## Quick Start
 
 ```bash
