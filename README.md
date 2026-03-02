@@ -5,7 +5,7 @@ An MCP server that captures, catalogs, and retrieves premium UI animations from 
 ## Quick Start
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/design-intelligence-mcp.git
+git clone https://github.com/bdredz/design-intelligence-mcp.git
 cd design-intelligence-mcp
 npm install
 npx playwright install chromium
